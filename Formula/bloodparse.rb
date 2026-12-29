@@ -5,6 +5,11 @@ class Bloodparse < Formula
   version "0.1.0"
   license "Apache-2.0"
 
+  bottle do
+    root_url "https://github.com/doug-andrade/bloodparse/releases/download/v0.1.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "5323f05a847c55d7de90fd4df9fa381267c4ebf8181798d2636fff02440b6ae3"
+  end
+
   on_macos do
     depends_on arch: :arm64
     depends_on macos: :sequoia
